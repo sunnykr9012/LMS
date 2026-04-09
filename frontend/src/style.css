@@ -1,0 +1,208 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f6f8;
+}
+
+.container {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #fff;
+  padding: 20px;
+  height: 100vh;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  color: #777;
+  cursor: pointer;
+}
+
+.sidebar .active {
+  background: #eef5f1;
+  color: #2e7d32;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.mic {
+  background: #fff;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.profile {
+  display: flex;
+  gap: 10px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  background: #ddd;
+  border-radius: 50%;
+}
+
+.role {
+  font-size: 12px;
+  color: #888;
+}
+
+/* Stats */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+/* Layout */
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.big {
+  padding: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* Mode */
+.mode button {
+  padding: 8px 12px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #eee;
+}
+
+.active-btn {
+  background: #d0e7d2 !important;
+}
+
+/* Buttons */
+.fetch {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #7fbf9f, #4caf50);
+  border: none;
+  color: white;
+  border-radius: 8px;
+}
+
+.process {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  background: #a5d6a7;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Table */
+.table-box {
+  margin-top: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+tr {
+  border-top: 1px solid #eee;
+}
+
+/* Voice */
+.voice {
+  text-align: center;
+}
+
+.robot {
+  font-size: 40px;
+}
+
+.listen {
+  font-weight: 500;
+}
+
+.help {
+  color: #888;
+}
+
+.voice-actions div {
+  background: #f1f1f1;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 20px;
+}
+
+.stop {
+  margin-top: 10px;
+  background: #7fbf9f;
+  border: none;
+  padding: 10px;
+  border-radius: 20px;
+  color: white;
+}
+
+/* Logs */
+.logs p {
+  font-size: 14px;
+  color: #666;
+}
