@@ -1,0 +1,2 @@
+body{font-family:Arial;margin:0}.app{display:flex}.sidebar{background:#fff;border-right:1px solid #ddd;padding:20px;width:220px}.sidebar p{cursor:pointer;padding:10px}.sidebar p:hover{background:#f0f0f0}.main{flex:1 1;padding:20px}input{padding:10px;width:300px}button{background:green;border:none;color:#fff;margin:10px;padding:10px}table{border-collapse:collapse;margin-top:20px;width:100%}td,th{border:1px solid #ddd;padding:10px}
+/*# sourceMappingURL=main.d0cfa1c9.css.map*/
